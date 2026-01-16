@@ -1,0 +1,90 @@
+.upload-area-wrapper {
+  width: 100%;
+}
+
+.upload-area {
+  border: 2px dashed #d0d0d0;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.upload-area:hover {
+  border-color: #2c3e50;
+  background-color: #f5f5f5;
+}
+
+.upload-area.drag-over {
+  border-color: #2c3e50;
+  background-color: #ecf0f1;
+  border-style: solid;
+  transform: scale(1.02);
+}
+
+.camera-icon {
+  color: #333;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.upload-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.upload-hint {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.error-message {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background-color: #fee;
+  border: 1px solid #fcc;
+  border-radius: 8px;
+  color: #c33;
+  font-size: 0.9rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.error-message::before {
+  content: "⚠️";
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .upload-area {
+    padding: 2rem 1.5rem;
+    min-height: 250px;
+  }
+  
+  .upload-text {
+    font-size: 1.1rem;
+  }
+  
+  .upload-hint {
+    font-size: 0.85rem;
+  }
+  
+  .camera-icon {
+    transform: scale(0.8);
+  }
+}
